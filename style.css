@@ -572,3 +572,16 @@ footer {
     body::before { width: 150px; height: 150px; top: 5%; right: -20px; }
     body::after { width: 100px; height: 100px; bottom: 10%; left: -20px; }
 }
+/* Дополнительные стили для раздела "Как я понимаю программу" */
+#program .text-box {
+    border-left-color: var(--air-force); /* Сделаем полоску синей для разнообразия */
+}
+
+#program .text-box:hover {
+    border-left-color: var(--brick-ember); /* При наведении становится красной */
+    background: rgba(80, 138, 168, 0.15); /* Чуть ярче фон при наведении */
+}
+
+#program .text-box h3 {
+    color: var(--pale-sky);
+}
